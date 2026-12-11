@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>RAMEZ STUDIO | International Architecture & Spatial Innovation</title>
+<meta name="claude:search" content="Multi-view website for RAMEZ STUDIO, an independent architecture and spatial innovation studio. Browse a filterable project portfolio with case studies, six services, an interactive kinetic façade experiment, and a project inquiry form. Black, white and red editorial design. Similar to an architecture studio portfolio site.">
+<style>
+:root{--ink:#090909;--paper:#fff;--red:#D71920;--mute:rgba(255,255,255,.6);color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--ink:#090909;--paper:#fff;--red:#D71920}}
+:root[data-theme="dark"]{--ink:#090909;--paper:#fff;--red:#D71920}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*{box-sizing:border-box}
+body{margin:0;background:var(--ink);color:var(--paper);font:16px/1.55 "Helvetica Neue",Arial,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+:focus-visible{outline:2px solid var(--red);outline-offset:3px}
+::selection{background:var(--red);color:#fff}
+header{position:fixed;top:env(safe-area-inset-top,0px);left:0;right:0;z-index:20;display:flex;justify-content:space-between;align-items:center;padding:20px 5vw;mix-blend-mode:difference}
+.logo{font-weight:700;letter-spacing:.28em;font-size:13px}.logo i{font-style:normal;color:var(--red)}
+nav a{margin-left:2.2rem;font-size:13px;letter-spacing:.08em}nav a:hover,nav a[aria-current]{color:var(--red)}
+@media(max-width:640px){nav a{margin-left:1rem;font-size:12px}}
+section.pad{padding:9rem 5vw 6rem}
+h1,h2,h3{margin:0;line-height:.98;letter-spacing:-.02em}
+.big{font-size:clamp(3rem,11vw,9.5rem);font-weight:700}
+.hero{min-height:100svh;display:flex;flex-direction:column;justify-content:flex-end;padding:8rem 5vw 4rem;position:relative;overflow:hidden}
+.hero .big{font-size:clamp(2.6rem,8.4vw,8rem);max-width:15em;position:relative}
+.w{display:inline-block;overflow:hidden;vertical-align:bottom;margin-right:.25em}.w b{display:inline-block;transform:translateY(110%);animation:up .9s cubic-bezier(.2,.7,.2,1) forwards;animation-delay:calc(var(--i)*80ms)}
+.w.r b{color:var(--red)}
+@keyframes up{to{transform:none}}
+.line{height:2px;background:var(--red);transform:scaleX(0);transform-origin:left;animation:ln 1.2s 1s forwards;margin:2rem 0 1.2rem;position:relative}
+@keyframes ln{to{transform:none}}
+.lead{max-width:34rem;color:var(--mute);position:relative}
+.btns{display:flex;gap:1rem;flex-wrap:wrap;margin-top:2rem;position:relative}
+.btn{display:inline-block;padding:1rem 1.8rem;border:1px solid var(--paper);font-size:14px;letter-spacing:.04em;transition:.25s}.btn:hover{background:var(--paper);color:var(--ink)}
+.btn.red{background:var(--red);border-color:var(--red);color:#fff}.btn.red:hover{background:var(--paper);color:var(--ink);border-color:var(--paper)}
+.plate{position:relative;aspect-ratio:4/3;background:linear-gradient(135deg,transparent 49.6%,var(--red) 49.8%,var(--red) 50.2%,transparent 50.4%),repeating-linear-gradient(0deg,#ffffff12 0 1px,transparent 1px 48px),repeating-linear-gradient(90deg,#ffffff12 0 1px,transparent 1px 48px),#151515}
+.plate::after{content:"Placeholder image";position:absolute;left:12px;bottom:9px;font-size:11px;opacity:.5}
+.hero .plate{position:absolute;inset:0;aspect-ratio:auto;opacity:.55}
+.light{background:var(--paper);color:var(--ink)}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1px;background:#09090933;margin-top:4rem}
+.cols>a{background:var(--paper);padding:1.6rem;display:block;transition:.25s}.cols>a:hover h3{color:var(--red)}
+.cols p{font-size:14px;margin:.6rem 0 0;color:#09090999}
+.filters{display:flex;flex-wrap:wrap;gap:.6rem;margin:3rem 0}
+.filters button{font:inherit;font-size:13px;background:none;color:inherit;border:1px solid #fff4;padding:.5rem 1rem;cursor:pointer}.filters button[aria-pressed=true]{background:var(--red);border-color:var(--red)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:3.5rem 2rem}
+.card{display:block}.card .plate{transition:transform .7s}.card .ov{overflow:hidden}.card:hover .plate{transform:scale(1.05)}.card:hover h2{color:var(--red)}
+.card h2{font-size:1.7rem;margin-top:1rem}.meta{color:var(--mute);font-size:14px;margin-top:.4rem}
+dl{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin:2.5rem 0}dt{color:var(--mute);font-size:13px}dd{margin:0}
+.case{max-width:46rem}.case h3{color:var(--red);font-size:1rem;letter-spacing:0;margin:2.5rem 0 .4rem}
+.svc{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:2rem;padding:2.5rem 0;border-top:1px solid #09090933}
+.svc h2{font-size:2rem}.svc ul{padding-left:1.1rem;margin:0;font-size:15px}
+.svc .btn{border-color:var(--red);background:var(--red);color:#fff;margin-top:1.4rem}
+label{display:block;font-size:14px;color:var(--mute)}
+input,select,textarea{display:block;width:100%;background:var(--ink);color:var(--paper);border:0;border-bottom:1px solid #fff4;font:inherit;padding:.7rem 0;margin-bottom:1.4rem;border-radius:0}input:focus,select:focus,textarea:focus{border-color:var(--red);outline:0}
+form{max-width:40rem}.note{font-size:13px;color:var(--mute);margin-bottom:1.4rem}
+#status{margin-top:1.2rem;color:var(--paper)}
+.lab{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:3rem;align-items:center;margin-top:3rem}
+.lab svg{width:100%;background:#151515}
+input[type=range]{accent-color:var(--red);padding:0;border:0}
+.cta{position:fixed;right:max(1rem,env(safe-area-inset-right,0px));bottom:calc(1rem + env(safe-area-inset-bottom,0px));z-index:20;background:var(--red);padding:.9rem 1.3rem;font-size:14px;transition:.25s}.cta:hover{background:var(--paper);color:var(--ink)}
+footer{padding:3rem 5vw;border-top:1px solid #fff2;color:var(--mute);font-size:13px;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}.w b,.line{transform:none}}
+</style>
+</head>
+<body>
+<header><a class="logo" href="#home">RAMEZ<i> STUDIO</i></a><nav aria-label="Main"><a href="#projects">Projects</a><a href="#services">Services</a><a href="#lab">Innovation Lab</a><a href="#contact">Contact</a></nav></header>
+<main id="app"></main>
+<a class="cta" id="cta" href="#contact">Start a project</a>
+<footer><span>© RAMEZ STUDIO. All project content is placeholder until replaced.</span><span>Contact email to be added</span></footer>
+<script>
+const CATS=["Architecture","Hospitality","Computational Design","Concept Design","Architectural Visualization","Innovation & Systems"];
+const P=[
+{id:"placeholder-pavilion",t:"Placeholder Pavilion",c:"Concept Design",loc:"Location to be confirmed",y:"2025",type:"Cultural pavilion",s:"Placeholder: a concept study exploring light, threshold and movement.",ch:"Placeholder: describe the brief and its constraints.",ap:"Placeholder: describe the design strategy, geometry and tools.",role:"Placeholder: concept design, modelling and visualization.",out:"Placeholder: describe the final result."},
+{id:"placeholder-resort",t:"Placeholder Resort",c:"Hospitality",loc:"Location to be confirmed",y:"2025",type:"Hospitality masterplan",s:"Placeholder: a guest journey organised as a sequence of spatial events.",ch:"Placeholder",ap:"Placeholder",role:"Placeholder",out:"Placeholder"},
+{id:"placeholder-facade",t:"Placeholder Responsive Façade",c:"Innovation & Systems",loc:"Research",y:"2026",type:"Kinetic façade study",s:"Placeholder: an adaptive façade mechanism responding to sun and occupancy.",ch:"Placeholder",ap:"Placeholder",role:"Placeholder",out:"Placeholder"}];
+const S=[
+["architectural-design","Architectural Design",["Architecture","Concept Design"],"From first concept to resolved scheme: design that is rigorous, buildable and memorable.","Unclear briefs, weak concepts, and schemes that lose intent as they develop.",["Concept and massing studies","Plans, sections and elevations","Design reports and presentations"]],
+["computational-parametric-design","Computational & Parametric Design",["Computational Design"],"Generative workflows that make complex geometry controllable and efficient.","Complex forms that are hard to iterate, rationalise or document.",["Parametric models","Geometry rationalisation","Optimisation and option studies"]],
+["architectural-innovation","Architectural Innovation",["Innovation & Systems"],"Kinetic, adaptive and integrated mechanisms developed as architecture, not add-ons.","Ideas that need a credible mechanism, not just an image.",["Mechanism concepts","Animated diagrams and prototypes","Integration strategy"]],
+["architectural-visualization","Architectural Visualization",["Architectural Visualization"],"Imagery and animation that communicate atmosphere and design intent.","Winning approvals, funding and stakeholder alignment.",["Still renders","Animations and walkthroughs","Presentation imagery"]],
+["hospitality-experience-design","Hospitality & Experience Design",["Hospitality"],"Environments choreographed around the guest journey.","Generic venues that lack a distinctive spatial identity.",["Experience concepts","Spatial and guest-flow planning","Concept through design development"]],
+["design-development-collaboration","Design Development & Collaboration",["Architecture"],"Working alongside firms and consultants to carry designs forward.","Capacity gaps and coordination risk between concept and delivery.",["Design development packages","Technical coordination","Drawing and model support"]]];
+const $=s=>document.querySelector(s);
+const plate=c=>`<div role="img" aria-label="Placeholder architectural image" class="plate ${c||""}"></div>`;
+const card=p=>`<a class="card" href="#p-${p.id}"><div class="ov">${plate()}</div><h2>${p.t}</h2><div class="meta">${p.c}, ${p.loc}, ${p.y}</div></a>`;
+function home(){const w="WE DON'T JUST DESIGN SPACES. WE INVENT EXPERIENCES.".split(" ");
+return `<section class="hero">${plate()}<h1 class="big" aria-label="${w.join(" ")}">${w.map((x,i)=>`<span class="w ${x.startsWith("INVENT")?"r":""}" aria-hidden="true"><b style="--i:${i}">${x}</b></span>`).join("")}</h1><div class="line"></div>
+<p class="lead">An independent architectural design studio exploring the intersection of architecture, technology, and spatial innovation.</p>
+<div class="btns"><a class="btn" href="#projects">Explore projects</a><a class="btn red" href="#contact">Start a project</a></div></section>
+<section class="light pad"><h2 class="big" style="font-size:clamp(2rem,5.5vw,4.5rem);max-width:15em">Architecture, computation and mechanism, developed as one discipline.</h2>
+<div class="cols">${S.map(s=>`<a href="#services"><h3>${s[1]}</h3><p>${s[3]}</p></a>`).join("")}</div></section>
+<section class="pad"><a class="big" href="#contact" style="font-size:clamp(2.4rem,8vw,7rem)">Tell us about your project</a></section>`}
+function projects(cat){const l=cat?P.filter(p=>p.c===cat):P;
+return `<section class="pad"><h1 class="big">Projects</h1><div class="filters" role="group" aria-label="Filter projects">${["All",...CATS].map(c=>`<button data-c="${c}" aria-pressed="${(cat||"All")===c}">${c}</button>`).join("")}</div>
+<div class="grid">${l.map(card).join("")||'<p class="meta">No projects in this category yet.</p>'}</div></section>`}
+function project(id){const p=P.find(x=>x.id===id);if(!p)return projects();
+return `<article>${plate("")}<div class="pad case" style="padding-top:4rem"><p class="meta">${p.c}</p><h1 class="big" style="font-size:clamp(2.4rem,7vw,5.5rem)">${p.t}</h1>
+<dl><div><dt>Location</dt><dd>${p.loc}</dd></div><div><dt>Type</dt><dd>${p.type}</dd></div><div><dt>Year</dt><dd>${p.y}</dd></div></dl><p style="font-size:1.25rem">${p.s}</p>
+${[["Design challenge",p.ch],["Design approach",p.ap],["My role",p.role],["Final outcome",p.out]].map(a=>`<h3>${a[0]}</h3><p>${a[1]}</p>`).join("")}
+<div class="grid" style="margin:3rem 0">${plate()}${plate()}</div><a class="btn red" href="#contact">Discuss a similar project</a></div></article>`}
+function services(){return `<div class="light pad"><h1 class="big">Services</h1><div style="margin-top:4rem">${S.map(s=>{const r=P.filter(p=>s[2].includes(p.c));
+return `<section class="svc" id="${s[0]}"><div><h2>${s[1]}</h2></div><div><p style="font-size:1.15rem;margin:0">${s[3]}</p><p style="font-size:14px"><b>Solves:</b> ${s[4]}</p>${r.map(p=>`<a href="#p-${p.id}" style="text-decoration:underline;margin-right:1rem;font-size:14px">${p.t}</a>`).join("")}</div>
+<div><ul>${s[5].map(d=>`<li>${d}</li>`).join("")}</ul><a class="btn" href="#contact" data-svc="${s[1]}">Enquire about this service</a></div></section>`}).join("")}</div></div>`}
+function lab(){return `<section class="pad"><h1 class="big">Innovation Lab</h1><p class="lead" style="margin-top:1.5rem">Experiment 01: a responsive façade. Move the sun and watch each louvre rotate to its own angle, a simplified model of the kinetic systems we develop.</p>
+<div class="lab"><svg id="fx" viewBox="0 0 400 300" role="img" aria-label="Interactive kinetic louvre façade diagram"></svg>
+<div><label for="sun">Sun angle: <span id="sv">30</span>°</label><input id="sun" type="range" min="0" max="90" value="30"><p class="note">Each slat sets its angle from the sun angle plus a phase offset, the basic rule behind many parametric façades.</p><a class="btn red" href="#contact">Discuss an innovation project</a></div></div></section>`}
+function drawFx(a){const sv=$("#fx");if(!sv)return;let h='<rect x="20" y="20" width="360" height="260" fill="none" stroke="#fff3"/>';
+for(let i=0;i<14;i++){const cx=38+i*25.4,k=Math.max(.06,Math.abs(Math.cos((a+i*4)*Math.PI/180)));h+=`<rect x="${cx-9*k}" y="30" width="${18*k}" height="240" fill="${i%5==0?"#D71920":"#fff"}" opacity=".85"/>`}sv.innerHTML=h}
+function contact(svc){const o=a=>a.map(x=>`<option>${x}</option>`).join("");
+return `<section class="pad"><h1 class="big">Start a project</h1><p class="lead" style="margin:1.5rem 0 3rem">Tell us about your project. Serious inquiries receive a considered reply within two business days.</p>
+<form id="f"><label>Name<input name="name" required></label><label>Email<input name="email" type="email" required></label><label>Company<input name="company"></label><label>Country<input name="country" required></label>
+<label>Project type<input name="type" required placeholder="For example: hotel, villa, pavilion"></label>
+<label>Service<select name="service"><option value="">Select a service</option>${S.map(s=>`<option ${s[1]===svc?"selected":""}>${s[1]}</option>`).join("")}</select></label>
+<label>Budget range<select><option value="">Select a range</option>${o(["Under $10k","$10k–$25k","$25k–$50k","$50k–$100k","$100k+","Not sure yet"])}</select></label>
+<label>Timeline<select><option value="">Select a timeline</option>${o(["As soon as possible","1–3 months","3–6 months","6+ months","Flexible"])}</select></label>
+<label>Project description<textarea name="d" rows="5" required minlength="20"></textarea></label>
+<p class="note">Your details are used only to respond to this inquiry and are never shared or sold.</p><button class="btn red" style="font:inherit;font-size:14px;cursor:pointer">Send inquiry</button><p id="status" role="status"></p></form></section>`}
+let svc="";
+function route(){const h=location.hash.slice(1)||"home";const v=h.startsWith("p-")?project(h.slice(2)):({home,projects:()=>projects(),services,lab,contact:()=>contact(svc)}[h]||home)();
+$("#app").innerHTML=v;scrollTo(0,0);$("#cta").style.display=h==="contact"?"none":"";
+document.querySelectorAll("nav a").forEach(a=>a.toggleAttribute("aria-current",a.getAttribute("href")==="#"+h));
+const f=$("#f");if(f)f.onsubmit=e=>{e.preventDefault();$("#status").textContent="This hosted preview has no server, so nothing was sent. The Next.js project’s /api/inquiry route handles real submissions once Supabase is connected."};
+if(h==="lab"){drawFx(30);$("#sun").oninput=e=>{$("#sv").textContent=e.target.value;drawFx(+e.target.value)}}svc=""}
+document.addEventListener("click",e=>{const b=e.target.closest(".filters button");if(b){const c=b.dataset.c;$("#app").innerHTML=projects(c==="All"?"":c);return}
+const s=e.target.closest("[data-svc]");if(s)svc=s.dataset.svc});
+addEventListener("hashchange",route);route();
+</script>
+</body>
+</html>
